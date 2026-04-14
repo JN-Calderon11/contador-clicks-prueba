@@ -1,0 +1,60 @@
+body{
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+}
+
+.card{
+    background: white;
+    padding: 50px;
+    border-radius: 25px;
+    text-align: center;
+    box-shadow: 0 10px 25px rgb(29, 24, 24);
+    width: 250px;
+}
+
+h1{
+     margin-bottom: 10px;
+     color:rgb(0, 0, 0);
+}
+
+#contador{
+    font-size: 60px;
+    margin: 20px ;
+    transition: 0.5s;
+}
+
+.botones button{
+    margin: 5px;
+    padding: 10px 20px;
+    font-size: 20px;
+    font-weight: bold;
+    background-color: aqua;
+    color: rgb(0,0,0);
+    border-radius: 20px;
+    cursor: pointer; 
+    transition: 0.3s;
+}
+
+.botones button:hover{
+    background-color: rgb(95, 95, 105);
+    transform: scale(1.1);
+}
+
+button:nth-child(3){
+    background: #ff2200;
+    color:black;
+}
+
+.reset{
+    background: #555;
+    color: white;
+    width: 100%;
+    
+}
+
+
